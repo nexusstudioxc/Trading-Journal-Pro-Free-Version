@@ -87,7 +87,7 @@ When reporting an issue, please include a short description and a screenshot of 
 
 ## Socials
 
-- **X (Twitter):** [@Nexusstudiox](https://x.com/Nexusstudiox)
+- **X (Twitter):** [@Nexusstudioxc](https://x.com/Nexusstudioxc)
 - **Telegram Channel:** [@Nexusstudiox](https://t.me/Nexus_studiox)
 - **Personal Telegram:** [@Nexushqh](https://t.me/Nexushqh)
 
